@@ -1,0 +1,15 @@
+{
+  "configurations": [
+    {
+      "name": "Win32",
+      "cStandard": "c99",
+      "compilerPath": "C:\\msys64\\ucrt64\\bin\\gcc.exe"
+    },
+    {
+      "name": "Mac",
+      "cStandard": "c99",
+      "compilerPath": "/usr/bin/gcc"
+    }
+  ],
+  "version": 4
+}
